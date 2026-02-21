@@ -1,0 +1,21 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профиль пользователя</title>
+</head>
+<body>
+  <h1>Ваш профиль</h1>
+  <p>Текущий email: <%= email %></p>
+
+  <h2>Сменить email</h2>
+  <form action="/update-email" method="POST">
+    <% if (csrfEnabled) { %>
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <% } %>
+    <input type="email" name="email" required>
+    <button type="submit">Обновить</button>
+  </form>
+</body>
+</html>

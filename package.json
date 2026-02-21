@@ -1,0 +1,16 @@
+{
+  "name": "kt3-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "start:vuln": "node app.js",
+    "start:protected": "set CSRF_PROTECTION=true&& node app.js",
+    "start:protected:strict": "set CSRF_PROTECTION=true&& set ORIGIN_CHECK=true&& node app.js",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
